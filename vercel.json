@@ -2,8 +2,8 @@
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/Mukhyaprana_Resume.pdf",
-      "destination": "/public/Mukhyaprana_Resume.pdf"
+      "source": "/Mukhyaprana_Bagalkotkar_Resume_2026.pdf",
+      "destination": "/public/Mukhyaprana_Bagalkotkar_Resume_2026.pdf"
     }
   ]
 }
