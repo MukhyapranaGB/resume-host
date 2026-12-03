@@ -1,4 +1,4 @@
-# Mukhyaprana – Resume
+# Mukhyaprana Bagalkotkar – Resume
 
 A simple, lightweight static website for hosting my professional resume using Vercel.
 
